@@ -11,7 +11,8 @@ Temperatura, Calor, Termómetro, Seguridad, Aviso.
 
 ## Poster
 La siguiente imagen corresponde al poster que recopila la informacion mas importante de este proyecto.
-Poster
+![Diapositiva1](https://github.com/user-attachments/assets/71f4cd76-ffd1-4b6b-9457-4def9dfc819c)
+
 
 ## Banner
 - Banner
