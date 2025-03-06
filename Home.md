@@ -19,4 +19,4 @@ La siguiente imagen corresponde al poster que recopila la informacion mas import
 
 ## Video
 En el video a continuacion se presenta la explicacion de la problemática, solución planteada, y las conclusiones a las que se llego en el proyecto. 
-![video](https://youtu.be/bnKNIiKG3h8)
+[![Alt text](https://img.youtube.com/vi/bnKNIiKG3h8/0.jpg)](https://www.youtube.com/watch?v=bnKNIiKG3h8)
