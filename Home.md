@@ -15,9 +15,8 @@ La siguiente imagen corresponde al poster que recopila la informacion mas import
 
 
 ## Banner
-- Banner
 ![image](https://github.com/user-attachments/assets/9189ddcf-7077-488e-a371-407c5e5823ee)
 
 ## Video
 En el video a continuacion se presenta la explicacion de la problemática, solución planteada, y las conclusiones a las que se llego en el proyecto. 
-- Video
+https://youtu.be/bnKNIiKG3h8
